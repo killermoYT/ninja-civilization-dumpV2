@@ -1,0 +1,6 @@
+distinct clan strings seen: 
+
+tables with clan fields (0):
+
+
+scored tables (0):

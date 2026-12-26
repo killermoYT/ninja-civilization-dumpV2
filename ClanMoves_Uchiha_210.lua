@@ -1,0 +1,2 @@
+-- game.ReplicatedStorage.SHC.ClanMoves_Uchiha
+-- Decompiler: Error 502

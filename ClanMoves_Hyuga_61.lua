@@ -1,0 +1,2 @@
+-- game.ReplicatedStorage.SHC.ClanMoves_Hyuga
+-- Decompiler: Error 502

@@ -1,0 +1,19 @@
+getgc => table #0
+getloadedmodules => absent
+getscripts => table #42854
+getinstances => absent
+getnilinstances => absent
+getsenv => absent
+getscriptenv => absent
+getrenv => absent
+getreg => absent
+getcallingscript => absent
+getscriptbytecode => ERR Matcha:39: missing argument #1 to 'getscriptbytecode' (Instance expected)
+getgc(true) => table #0
+require(instance) => ERR Matcha:45: invalid argument #1 to 'require' (string expected, got Instance)
+require(path) => ERR Matcha:46: Unsupported file extension: .Config
+decompile(instance) => string -- Decompiled game.ReplicatedStorage.SHC.Config
+
+local v_u_2
+decompile(bytecode) => ERR Matcha:49: invalid argument #1 to 'decompile' (Instance expected, got string)
+getscriptbytecode(instance) => string ‹SusanooGetAttribute	WoodGolemMoveSusanooDashCooldown

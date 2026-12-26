@@ -1,0 +1,2 @@
+-- game.ReplicatedStorage.SHC.ArmourArt
+-- Decompiler: Error 502

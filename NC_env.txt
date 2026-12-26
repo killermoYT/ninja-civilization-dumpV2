@@ -1,0 +1,10 @@
+hookmetamethod=false
+decompile=true
+getgc=true
+invoke=true
+getsenv=false
+writefile=true
+bytecode=true
+getrawmetatable=false
+getupvalues=false
+identity=?

@@ -1,0 +1,15 @@
+char game.Workspace.Dolitlissss.Clan="Akimichi"
+char game.Workspace.Dolitlissss.Surname="Akimichi"
+char game.Workspace.Dolitlissss.Traits="{\"elements\":[\"Wind\",\"Earth\",\"Water\",\"Fire\",\"Lightning\"],\"body\":\"Ninjutsu\"}"
+char game.Workspace.Dolitlissss.Eye="None"
+char game.Workspace.Dolitlissss.EyesOwned=""
+char game.Workspace.Dolitlissss.Element="Earth"
+char game.Workspace.Dolitlissss.Age=25
+char game.Workspace.Dolitlissss.Generation=1
+char game.Workspace.Dolitlissss.ParentName=""
+char game.Workspace.Dolitlissss.DisplayName="Dolitlissss"
+char game.Workspace.Dolitlissss.Village=2
+figure game.Players.Dolitlissss.PlayerGui.SHC_SaveFigure.Figure0.Eye="None"
+figure game.Players.Dolitlissss.PlayerGui.SHC_SaveFigure.Figure0.Element="Lightning"
+figure game.Players.Dolitlissss.PlayerGui.SHC_SaveFigure.Figure0.Age=1
+figure game.Players.Dolitlissss.PlayerGui.SHC_SaveFigure.Figure0.DisplayName="Dolitlissss"

@@ -1,0 +1,2 @@
+-- game.StarterPlayer.PlayerModule.InputSetup
+-- Decompiler: Invalid bytecodes

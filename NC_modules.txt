@@ -1,0 +1,329 @@
+game.ReplicatedStorage.AntiCheat_Token
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic.AcrylicBlur
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic.AcrylicPaint
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic.CreateAcrylic
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic.Themes
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic.Themes.Alert
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic.Themes.Amethyst
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic.Themes.Aqua
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic.Themes.Critical
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic.Themes.Dark
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic.Themes.Darker
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic.Themes.Light
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic.Themes.Rose
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic.Themes.Warning
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.Acrylic.Utils
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.NetBridge
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.NetCrypt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.NetworkClientSync
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.Shared_Core.NotificationUI
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.Names
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.Config
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.VFXData
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.VillageCatalog
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.VillageBuilding
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.VillagePropData
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.VillageArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.PunchMotion
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.Seasons
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.SoundFX
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.CivilInput
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.Placement
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.AdminFields
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.Biomes
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.OutlawGear
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.VillagePropExtra
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.Faces
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.SusanooArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.Theme
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.VillageInteriors
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.OneTailArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.NarutoLands
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.HandSeals
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ClanMoves_Aburame
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ClanMoves_Akimichi
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ClanMoves_Inuzuka
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ClanMoves_Nara
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ClanMoves_Otsutsuki
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ClanMoves_Senju
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ClanMoves_Uzumaki
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.SkillTree
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.OneTailAnims
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.Traits
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.BoatArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.LeeM1
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.KatanaArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.VillageLanternArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ShukakuAnims
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ArmourArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ClanMoves_Uchiha
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ClanMoves_Hyuga
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.VillageSigns
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.VillageFarm
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.WagonMove
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.QuickChat
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.RamenShopArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.FountainArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.DecorArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ClanMoves_Taijutsu
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.Balance
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.BladeSkills
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.GreatR6Keys
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.GreatR6Motion
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.GreatWeaponArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.KubiRest
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.MeetingRoomArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.SharkM1
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.SharkSwordArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.TransformArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.TransformClips
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.TransformClips_Itachi_S2_Half
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.TransformClips_Itachi_S3_Full
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.TransformClips_Obito_S2_Half
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.TransformClips_Obito_S3_Full
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.TransformClips_Sasuke_S2_Half
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.TransformClips_Sasuke_S3_Full
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.TransformClips_Shisui_S2_Half
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.TransformClips_Shisui_S3_Full
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.TransformClips_WoodGolem
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.VillageCrests
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.KunaiArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.WeaponM1
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.WeaponStyles_kubi
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.CaveArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.WeaponStyles_katana
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.CaveTrial
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.PeakTrial
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ClanMoves_ToadSage
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.GiantM1
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.PeakArt
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.SusanooRegalia
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.WeaponStyles_shark
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ClanMoves_SnakeSage
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.SusanooMotion
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.WeaponStyles_gunbai
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.WeaponStyles_kunai
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.ElementMoves
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.WeaponStyles
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.SageGiants
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
+
+game.ReplicatedStorage.SHC.WalkMotion
+  require failed: invalid argument #1 to 'require' (string expected, got Instance)
